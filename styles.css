@@ -297,7 +297,7 @@ h2 {
 .about-image-wrap figure figcaption {
   margin-top: 0.75rem;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.65rem;
   text-align: center;
 }
 
@@ -654,12 +654,13 @@ h2 {
   object-fit: cover;
 }
 
-.gallery-item figcaption {
-  margin-top: 0.5rem;
-  color: var(--brand-text);
-  font-size: 0.7rem;
-  font-weight: 500;
+.gallery-credit {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
   text-align: center;
+  font-style: italic;
 }
 
 .performance-slot {
